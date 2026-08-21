@@ -19,8 +19,18 @@ li{margin-bottom:8px}
 .objetivos{background:#ede9fe;padding:20px;border-radius:8px;border-left:5px solid var(--amber)}
 .activity-card{background:#f8f9fa;border-left:5px solid #4338ca;padding:20px;margin:15px 0;border-radius:8px}
 .activity-card h3{color:#1e1b4b;margin-bottom:8px}
-.exemplo-box{background:#fffbeb;border:1px dashed #d97706;padding:15px 18px;border-radius:8px;margin-top:10px;font-size:.95em}
-.exemplo-box strong{color:#92400e}
+.elemento-item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #eee}
+.elemento-item:last-child{border-bottom:none}
+.elemento-num{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#92400e 0%,#b45309 100%);color:#fef3c7;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1em}
+.elemento-body h3{color:#1e1b4b;font-size:1.1em;margin-bottom:4px}
+.elemento-body p{margin-bottom:6px;color:#333}
+.elemento-body .elemento-ex{background:#fffbeb;border-left:4px solid #d97706;padding:10px 14px;border-radius:6px;font-size:.92em;margin-top:6px}
+.elemento-body .elemento-ex strong{color:#92400e}
+.dicas-box{background:#ede9fe;border-radius:8px;padding:20px;margin-top:15px}
+.dicas-box h3{color:#1e1b4b;margin-bottom:10px}
+.dicas-box ul{margin-left:20px}
+.dicas-box li{margin-bottom:8px}
+.dicas-box li strong{color:#4338ca}
 .fase-badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:.78em;font-weight:700;margin-bottom:15px;background:rgba(99,102,241,.12);color:#4338ca;border:1px solid rgba(99,102,241,.3)}
 .nav-buttons{display:flex;gap:15px;margin-top:20px;flex-wrap:wrap}
 .nav-btn{padding:12px 24px;background:linear-gradient(135deg,#92400e 0%,#b45309 100%);color:#fef3c7;text-decoration:none;border-radius:8px;font-weight:bold;transition:all 0.3s;border:none;cursor:pointer}
@@ -41,42 +51,119 @@ li{margin-bottom:8px}
 <div class="fase-badge">Fase 1 — Revisão e Consolidação</div>
 <div class="objetivos">
 <ul>
-<li>Buscar e selecionar fontes relevantes em bases científicas especializadas</li>
-<li>Aplicar critérios de qualidade, atualidade e relevância na seleção de referências</li>
-<li>Organizar e fichar a literatura relacionada ao tema de Segurança da Informação</li>
-<li>Redigir a seção de trabalhos relacionados / estado da arte</li>
+<li>Compreender os elementos essenciais de uma boa revisão bibliográfica</li>
+<li>Ler criticamente a revisão bibliográfica/fundamentação teórica do TG I, identificando elementos presentes e ausentes</li>
+<li>Verificar a pertinência e atualidade das fontes utilizadas no contexto de Segurança da Informação</li>
+<li>Elaborar um plano objetivo de ajustes e atualização bibliográfica</li>
 </ul>
 </div>
 </div>
 <div class="section">
 <h2>📖 Conteúdo</h2>
+<p>Uma boa revisão bibliográfica (ou fundamentação teórica) costuma conter estes elementos:</p>
+
+<h3 style="color:#92400e;margin-top:20px;margin-bottom:10px">Elementos essenciais</h3>
+
+<div class="elemento-item">
+<div class="elemento-num">1</div>
+<div class="elemento-body">
+<h3>Delimitação do escopo da revisão</h3>
+<p>Defina claramente quais temas e conceitos serão abordados, evitando revisões genéricas demais.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> Em vez de revisar "segurança da informação" de forma ampla, delimitar para "técnicas de detecção de intrusão baseadas em machine learning".</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">2</div>
+<div class="elemento-body">
+<h3>Seleção de fontes relevantes e atuais</h3>
+<p>Priorize artigos de bases indexadas, publicados majoritariamente nos últimos 3 a 5 anos.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> Citar artigos do IEEE Xplore sobre detecção de intrusão publicados entre 2022 e 2026, em vez de fontes de blogs desatualizados.</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">3</div>
+<div class="elemento-body">
+<h3>Organização lógica dos conceitos</h3>
+<p>Estruture por tema, cronologia ou abordagem metodológica — não como uma lista solta de resumos.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> Organizar a revisão em subtópicos como "Detecção baseada em assinatura", "Detecção baseada em anomalia" e "Abordagens híbridas".</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">4</div>
+<div class="elemento-body">
+<h3>Síntese crítica (não apenas resumo)</h3>
+<p>Compare, relacione e posicione-se sobre os trabalhos citados, em vez de apenas descrever um a um.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> "Enquanto Silva (2023) obteve 92% de acurácia com Random Forest, Souza (2024) alcançou resultado semelhante com menor custo computacional usando XGBoost."</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">5</div>
+<div class="elemento-body">
+<h3>Comparação entre trabalhos relacionados (estado da arte)</h3>
+<p>Evidencie semelhanças, diferenças e limitações entre os estudos citados.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> Comparar diferentes datasets usados (CICIDS2017, NSL-KDD) e discutir vantagens e desvantagens de cada um.</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">6</div>
+<div class="elemento-body">
+<h3>Identificação de lacunas (gap)</h3>
+<p>Aponte o que ainda não foi resolvido pela literatura, abrindo espaço para o seu trabalho.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> "Nenhum dos trabalhos revisados avaliou o desempenho do modelo em tráfego criptografado por TLS 1.3."</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">7</div>
+<div class="elemento-body">
+<h3>Uso equilibrado de citação direta e indireta</h3>
+<p>Priorize a paráfrase, reservando citações diretas para definições muito específicas.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> Parafrasear a definição de ransomware apresentada por um autor, em vez de copiar o trecho literalmente.</div>
+</div>
+</div>
+
+<div class="elemento-item">
+<div class="elemento-num">8</div>
+<div class="elemento-body">
+<h3>Conexão com o problema de pesquisa do TG</h3>
+<p>A revisão deve terminar mostrando como fundamenta e justifica a proposta do trabalho.</p>
+<div class="elemento-ex"><strong>Exemplo (Segurança da Informação):</strong> "Diante das limitações identificadas, este trabalho propõe avaliar um modelo de detecção robusto a tráfego criptografado."</div>
+</div>
+</div>
+
+<div class="dicas-box">
+<h3>💡 Dicas práticas</h3>
 <ul>
-<li>Bases de dados científicas em Computação e Segurança da Informação (IEEE Xplore, ACM Digital Library, Scopus, SciELO)</li>
-<li>Operadores de busca booleanos e estratégias de refinamento (AND, OR, NOT, aspas, truncamento)</li>
-<li>Critérios de seleção: relevância, atualidade (últimos 3–5 anos), fator de impacto, indexação</li>
-<li>Fichamento e organização com gerenciadores de referências (Mendeley, Zotero)</li>
-<li>Redação do estado da arte: comparação crítica entre trabalhos relacionados</li>
+<li><strong>Priorize fontes primárias</strong> (artigos, normas técnicas) em vez de fontes secundárias (blogs, sites genéricos).</li>
+<li><strong>Evite a "cascata de resumos":</strong> não liste autor por autor sem conectar as ideias entre si.</li>
+<li><strong>Atualize a cada nova entrega:</strong> novos trabalhos publicados devem ser incorporados progressivamente.</li>
+<li><strong>Cite de forma proporcional:</strong> não deixe um único autor ou fonte dominar toda a revisão.</li>
 </ul>
-<div class="exemplo-box">
-<strong>Exemplo aplicado (Segurança da Informação):</strong> Ao pesquisar sobre detecção de phishing, o aluno busca no IEEE Xplore por ("phishing detection" AND "machine learning") filtrando por publicações a partir de 2022, fichando cada artigo com objetivo, dataset utilizado, técnica aplicada e principais resultados.
 </div>
 </div>
 <div class="section">
 <h2>✏️ Atividades Práticas</h2>
+<p style="margin-bottom:15px">Nesta semana, o trabalho é feito em cima da <strong>revisão bibliográfica já escrita no TG I</strong>: o objetivo é ler criticamente o texto existente e verificar se os elementos essenciais estão presentes, atualizados e bem aplicados ao contexto de Segurança da Informação.</p>
 
 <div class="activity-card">
-  <h3>Exercício 1: Busca em Bases Especializadas</h3>
-  <p><strong>Objetivo:</strong> Realizar buscas estruturadas com operadores booleanos sobre o tema do trabalho em pelo menos duas bases (ex.: IEEE Xplore e Scopus), documentando as strings de busca utilizadas.</p>
+  <h3>Exercício 1: Checklist dos 8 Elementos</h3>
+  <p><strong>Objetivo:</strong> Reler a revisão bibliográfica/fundamentação teórica do TG I e marcar, para cada um dos 8 elementos essenciais, se ele está <em>presente</em>, <em>ausente</em> ou <em>incompleto</em> no texto.</p>
+  <p><strong>Duração:</strong> 30 minutos</p>
+</div>
+<div class="activity-card">
+  <h3>Exercício 2: Verificação de Pertinência e Atualidade</h3>
+  <p><strong>Objetivo:</strong> Avaliar se as fontes citadas são atuais (últimos 3-5 anos) e pertinentes ao tema específico de SI do trabalho, ou se estão genéricas/desatualizadas.</p>
+  <p><strong>Perguntas-guia:</strong> As fontes cobrem os avanços mais recentes do tema? A revisão está organizada tematicamente ou é uma lista solta de resumos? Existe comparação crítica entre os trabalhos, ou apenas descrição isolada?</p>
   <p><strong>Duração:</strong> 40 minutos</p>
 </div>
 <div class="activity-card">
-  <h3>Exercício 2: Fichamento de Artigos</h3>
-  <p><strong>Objetivo:</strong> Fichar 5 artigos científicos dos últimos 3 anos relacionados ao tema de Segurança da Informação, sintetizando objetivo, metodologia e principais resultados de cada um.</p>
-  <p><strong>Duração:</strong> 45 minutos</p>
-</div>
-<div class="activity-card">
-  <h3>Exercício 3: Redação do Estado da Arte</h3>
-  <p><strong>Objetivo:</strong> Redigir um parágrafo comparando três trabalhos relacionados (ex.: diferentes abordagens de detecção de malware), destacando a lacuna que o trabalho de graduação pretende preencher.</p>
+  <h3>Exercício 3: Plano de Atualização Bibliográfica</h3>
+  <p><strong>Objetivo:</strong> Elaborar uma lista objetiva de ajustes: quais fontes precisam ser substituídas ou atualizadas, quais lacunas precisam ser mais bem evidenciadas e quantas referências novas devem ser buscadas.</p>
   <p><strong>Duração:</strong> 30 minutos</p>
 </div>
 </div>
