@@ -147,6 +147,96 @@ li{margin-bottom:8px}
 </div>
 </div>
 <div class="section">
+<h2>🔍 Protocolo de Busca e Seleção de Trabalhos</h2>
+<p>Quando a metodologia envolve uma revisão sistemática ou mapeamento da literatura como etapa preparatória, é importante descrever <strong>como</strong> os trabalhos foram buscados e selecionados — não apenas quais foram citados. Um fluxograma representativo ajuda o leitor (e a banca) a visualizar o processo.</p>
+
+<div style="background:#fafafa;border-radius:10px;padding:20px;margin-top:15px;display:flex;justify-content:center;overflow-x:auto">
+<svg viewBox="0 0 720 620" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+<defs>
+<marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#92400e"/>
+</marker>
+</defs>
+
+<rect x="190" y="10" width="340" height="60" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="360" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">1. Definição da String de Busca</text>
+<text x="360" y="52" text-anchor="middle" font-size="11" fill="#78350f">("intrusion detection" AND "machine learning")</text>
+
+<line x1="360" y1="70" x2="360" y2="98" stroke="#92400e" stroke-width="2" marker-end="url(#seta)"/>
+
+<rect x="190" y="100" width="340" height="60" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="360" y="124" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">2. Busca nas Bases de Dados</text>
+<text x="360" y="142" text-anchor="middle" font-size="11" fill="#78350f">IEEE Xplore · ACM DL · Scopus · Google Scholar</text>
+
+<line x1="360" y1="160" x2="360" y2="188" stroke="#92400e" stroke-width="2" marker-end="url(#seta)"/>
+
+<rect x="220" y="190" width="280" height="55" rx="10" fill="#ede9fe" stroke="#4338ca" stroke-width="2"/>
+<text x="360" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">3. Registros Identificados</text>
+<text x="360" y="231" text-anchor="middle" font-size="12" fill="#312e81">Exemplo: 245 artigos encontrados</text>
+
+<line x1="360" y1="245" x2="360" y2="273" stroke="#92400e" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="530" y="200" width="170" height="40" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="615" y="216" text-anchor="middle" font-size="10.5" fill="#991b1b">− 35 duplicatas</text>
+<text x="615" y="231" text-anchor="middle" font-size="10.5" fill="#991b1b">removidas</text>
+<line x1="500" y1="217" x2="533" y2="217" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+<rect x="220" y="275" width="280" height="55" rx="10" fill="#ede9fe" stroke="#4338ca" stroke-width="2"/>
+<text x="360" y="298" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">4. Após Remoção de Duplicatas</text>
+<text x="360" y="316" text-anchor="middle" font-size="12" fill="#312e81">Exemplo: 210 artigos</text>
+
+<line x1="360" y1="330" x2="360" y2="358" stroke="#92400e" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="530" y="285" width="170" height="55" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="615" y="304" text-anchor="middle" font-size="10.5" fill="#991b1b">− 150 excluídos</text>
+<text x="615" y="318" text-anchor="middle" font-size="10.5" fill="#991b1b">(título/resumo fora</text>
+<text x="615" y="331" text-anchor="middle" font-size="10.5" fill="#991b1b">dos critérios)</text>
+<line x1="500" y1="302" x2="533" y2="302" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+<rect x="220" y="360" width="280" height="55" rx="10" fill="#ede9fe" stroke="#4338ca" stroke-width="2"/>
+<text x="360" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">5. Triagem (Título e Resumo)</text>
+<text x="360" y="401" text-anchor="middle" font-size="12" fill="#312e81">Exemplo: 60 artigos elegíveis</text>
+
+<line x1="360" y1="415" x2="360" y2="443" stroke="#92400e" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="530" y="370" width="170" height="55" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="615" y="389" text-anchor="middle" font-size="10.5" fill="#991b1b">− 35 excluídos</text>
+<text x="615" y="403" text-anchor="middle" font-size="10.5" fill="#991b1b">(texto completo não</text>
+<text x="615" y="416" text-anchor="middle" font-size="10.5" fill="#991b1b">atende aos critérios)</text>
+<line x1="500" y1="387" x2="533" y2="387" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+<rect x="220" y="445" width="280" height="55" rx="10" fill="#ede9fe" stroke="#4338ca" stroke-width="2"/>
+<text x="360" y="468" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">6. Leitura Completa (Full-text)</text>
+<text x="360" y="486" text-anchor="middle" font-size="12" fill="#312e81">Exemplo: 25 artigos avaliados</text>
+
+<line x1="360" y1="500" x2="360" y2="528" stroke="#92400e" stroke-width="2" marker-end="url(#seta)"/>
+
+<rect x="190" y="530" width="340" height="65" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="360" y="556" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">7. Trabalhos Incluídos na Revisão</text>
+<text x="360" y="576" text-anchor="middle" font-size="12" fill="#14532d">Exemplo final: 18 artigos</text>
+</svg>
+</div>
+
+<h3 style="color:#92400e;margin-top:25px;margin-bottom:10px">Como construir a string de busca</h3>
+<p>Combine os termos centrais do tema usando operadores booleanos e sinônimos entre parênteses. Use aspas para expressões exatas e truncamento (*) para variações de palavra.</p>
+<div class="elemento-ex" style="margin-top:8px"><strong>Exemplo (Segurança da Informação):</strong> <code>("intrusion detection" OR "IDS") AND ("machine learning" OR "deep learning") AND ("network traffic")</code> — usada para buscar trabalhos sobre detecção de intrusão baseada em aprendizado de máquina em tráfego de rede.</div>
+<div class="elemento-ex" style="margin-top:8px"><strong>Outro exemplo:</strong> <code>"phishing detection" AND ("neural network*" OR "NLP") AND NOT "email spam"</code> — refina a busca para detecção de phishing, excluindo trabalhos focados apenas em spam.</div>
+
+<h3 style="color:#92400e;margin-top:20px;margin-bottom:10px">Critérios de Inclusão</h3>
+<ul>
+<li>Artigos publicados em periódicos ou anais de congresso com revisão por pares</li>
+<li>Trabalhos publicados nos últimos 5 anos (2021–2026)</li>
+<li>Estudos que tratam diretamente do tema de SI investigado (ex.: detecção de intrusão em redes IoT)</li>
+<li>Trabalhos disponíveis na íntegra (full-text)</li>
+</ul>
+
+<h3 style="color:#92400e;margin-top:20px;margin-bottom:10px">Critérios de Exclusão</h3>
+<ul>
+<li>Artigos duplicados entre bases de dados</li>
+<li>Resumos, pôsteres ou trabalhos não revisados por pares</li>
+<li>Estudos fora do escopo (ex.: segurança física, sem relação com SI)</li>
+<li>Trabalhos sem acesso ao texto completo ou em idiomas não dominados pelo autor</li>
+</ul>
+<div class="elemento-ex"><strong>Exemplo aplicado:</strong> Ao pesquisar sobre "detecção de ransomware com machine learning", o aluno exclui artigos que tratam apenas de políticas de backup (fora do escopo técnico) e mantém apenas os que descrevem modelos de classificação aplicados a amostras de malware.</div>
+</div>
+<div class="section">
 <h2>✏️ Atividades Práticas</h2>
 <p style="margin-bottom:15px">Nesta semana, o trabalho é feito em cima da <strong>metodologia já escrita no TG I</strong>: o objetivo é ler criticamente o texto existente e verificar se os elementos essenciais estão presentes, coerentes e reprodutíveis no contexto de Segurança da Informação.</p>
 
@@ -165,6 +255,11 @@ li{margin-bottom:8px}
   <h3>Exercício 3: Plano de Ajustes Metodológicos</h3>
   <p><strong>Objetivo:</strong> Listar os pontos que precisam ser detalhados, corrigidos ou justificados na metodologia, priorizando os que impactam a validade do experimento.</p>
   <p><strong>Duração:</strong> 30 minutos</p>
+</div>
+<div class="activity-card">
+  <h3>Exercício 4: Protocolo de Busca Bibliográfica</h3>
+  <p><strong>Objetivo:</strong> Construir a string de busca do tema do trabalho, definir critérios de inclusão e exclusão, e preencher o fluxograma (identificação → triagem → elegibilidade → inclusão) com os números reais obtidos na sua busca.</p>
+  <p><strong>Duração:</strong> 40 minutos</p>
 </div>
 </div>
 <div class="nav-buttons">
