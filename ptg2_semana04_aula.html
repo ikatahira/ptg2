@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Semana 04 – Normas ABNT: Formatação e Referências | PTG II</title>
+<title>Semana 04 – Metodologia | PTG II</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;line-height:1.6;background:#f0f2f5}
@@ -19,6 +19,8 @@ li{margin-bottom:8px}
 .objetivos{background:#ede9fe;padding:20px;border-radius:8px;border-left:5px solid var(--amber)}
 .activity-card{background:#f8f9fa;border-left:5px solid #4338ca;padding:20px;margin:15px 0;border-radius:8px}
 .activity-card h3{color:#1e1b4b;margin-bottom:8px}
+.exemplo-box{background:#fffbeb;border:1px dashed #d97706;padding:15px 18px;border-radius:8px;margin-top:10px;font-size:.95em}
+.exemplo-box strong{color:#92400e}
 .fase-badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:.78em;font-weight:700;margin-bottom:15px;background:rgba(99,102,241,.12);color:#4338ca;border:1px solid rgba(99,102,241,.3)}
 .nav-buttons{display:flex;gap:15px;margin-top:20px;flex-wrap:wrap}
 .nav-btn{padding:12px 24px;background:linear-gradient(135deg,#92400e 0%,#b45309 100%);color:#fef3c7;text-decoration:none;border-radius:8px;font-weight:bold;transition:all 0.3s;border:none;cursor:pointer}
@@ -29,7 +31,7 @@ li{margin-bottom:8px}
 <body>
 <div class="header">
 <div class="header-content">
-<h1>📋 Semana 04 — Normas ABNT: Formatação e Referências</h1>
+<h1>📋 Semana 04 — Metodologia</h1>
 <p class="sub">Projeto de Trabalho de Graduação II · Fase 1 — Revisão e Consolidação</p>
 </div>
 </div>
@@ -39,39 +41,42 @@ li{margin-bottom:8px}
 <div class="fase-badge">Fase 1 — Revisão e Consolidação</div>
 <div class="objetivos">
 <ul>
-<li>Aplicar corretamente a NBR 14724 na formatação do documento</li>
-<li>Revisar e corrigir todas as referências segundo NBR 6023</li>
-<li>Padronizar citações diretas e indiretas conforme NBR 10520</li>
-<li>Formatar elementos pré-textuais e pós-textuais</li>
+<li>Definir e justificar o tipo de pesquisa quanto à natureza, abordagem e objetivos</li>
+<li>Selecionar procedimentos técnicos adequados ao problema de Segurança da Informação investigado</li>
+<li>Descrever com precisão os instrumentos de coleta e o ambiente experimental</li>
+<li>Garantir coerência entre problema de pesquisa, objetivos e método</li>
 </ul>
 </div>
 </div>
 <div class="section">
 <h2>📖 Conteúdo</h2>
 <ul>
-<li>NBR 14724:2011 — Estrutura do trabalho acadêmico</li>
-<li>NBR 6023:2018 — Referências bibliográficas</li>
-<li>NBR 10520:2023 — Citações em documentos</li>
-<li>Figuras, tabelas, quadros e listas</li>
+<li>Tipos de pesquisa: exploratória, descritiva, explicativa; qualitativa, quantitativa, quali-quantitativa</li>
+<li>Procedimentos técnicos: estudo de caso, pesquisa experimental, design science research, pesquisa-ação</li>
+<li>Instrumentos de coleta: testbeds, datasets públicos, coleta de logs, questionários, testes controlados de intrusão</li>
+<li>Aspectos éticos: uso responsável de dados, ambientes isolados, autorização formal para testes</li>
 </ul>
+<div class="exemplo-box">
+<strong>Exemplo aplicado (Segurança da Informação):</strong> Um TG que avalia a eficácia de um sistema de detecção de intrusão (IDS) baseado em machine learning pode adotar pesquisa aplicada, de abordagem quantitativa, com procedimento experimental — utilizando o dataset CICIDS2017 e ferramentas como Wireshark e Scikit-learn como instrumentos.
+</div>
 </div>
 <div class="section">
 <h2>✏️ Atividades Práticas</h2>
 
 <div class="activity-card">
-  <h3>Exercício 1: Checklist de Formatação</h3>
-  <p><strong>Objetivo:</strong> Aplicar checklist de formatação ABNT no documento, marcando itens conformes e pendentes.</p>
+  <h3>Exercício 1: Definição do Tipo de Pesquisa</h3>
+  <p><strong>Objetivo:</strong> Classificar o trabalho quanto à natureza, abordagem e objetivos, justificando a escolha (ex.: pesquisa aplicada e experimental para avaliar a eficácia de um firewall de aplicação web).</p>
+  <p><strong>Duração:</strong> 30 minutos</p>
+</div>
+<div class="activity-card">
+  <h3>Exercício 2: Descrição do Ambiente Experimental</h3>
+  <p><strong>Objetivo:</strong> Descrever o ambiente/testbed que será utilizado na pesquisa (ex.: rede simulada em laboratório, dataset público, ferramentas como Snort, Nmap ou Metasploit em ambiente controlado).</p>
   <p><strong>Duração:</strong> 45 minutos</p>
 </div>
 <div class="activity-card">
-  <h3>Exercício 2: Revisão de Referências</h3>
-  <p><strong>Objetivo:</strong> Revisar e corrigir todas as referências do trabalho segundo NBR 6023:2018.</p>
-  <p><strong>Duração:</strong> 55 minutos</p>
-</div>
-<div class="activity-card">
-  <h3>Exercício 3: Padronização de Citações</h3>
-  <p><strong>Objetivo:</strong> Identificar e corrigir problemas de citação direta e indireta no texto.</p>
-  <p><strong>Duração:</strong> 25 minutos</p>
+  <h3>Exercício 3: Matriz de Coerência Metodológica</h3>
+  <p><strong>Objetivo:</strong> Preencher matriz relacionando problema × objetivo × método × instrumento × análise, aplicada ao tema de Segurança da Informação escolhido.</p>
+  <p><strong>Duração:</strong> 30 minutos</p>
 </div>
 </div>
 <div class="nav-buttons">
