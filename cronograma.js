@@ -3,7 +3,7 @@
 // (R) indica reposição aos sábados, ainda sujeita a confirmação.
 const CRONOGRAMA = {
   ano: 2027,
-  slides: "", // cole aqui o link público de visualização dos slides
+  slides: "https://canva.link/94wkckb58k44o25", // link público de visualização dos slides
   turmas: ["Manhã", "Noite"],
   aulas: {
     1: ["19/02", "18/02"],
