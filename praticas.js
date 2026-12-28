@@ -131,6 +131,13 @@ const PRATICAS = {
     ]
   },
   3: {
+    video: {
+      youtube: "aWbYDyaxU0A",
+      titulo: "Aspas e asterisco na busca de artigos",
+      duracao: "1 min 26 s",
+      credito: "Sua Pesquisa Científica",
+      observe: "quando vale usar as aspas e quando vale usar o asterisco?"
+    },
     atividades: [
       {
         id: "busca",
@@ -196,6 +203,13 @@ const PRATICAS = {
     ]
   },
   4: {
+    video: {
+      youtube: "F0BQ6rntn_Y",
+      titulo: "Como fazer citações pela NBR 10520",
+      duracao: "2 min 18 s",
+      credito: "Sistema de Bibliotecas da Unipampa",
+      observe: "o que muda entre copiar um trecho e escrever a ideia com as suas palavras?"
+    },
     atividades: [
       {
         id: "tipos",
@@ -259,6 +273,13 @@ const PRATICAS = {
     ]
   },
   5: {
+    video: {
+      youtube: "5fvAWxsxNSo",
+      titulo: "Tipos comuns de plágio acadêmico",
+      duracao: "1 min 44 s",
+      credito: "Biblioteca do Conjunto das Químicas",
+      observe: "por que reaproveitar um trabalho seu sem avisar também é um problema?"
+    },
     atividades: [
       {
         id: "conduta",
@@ -335,6 +356,13 @@ const PRATICAS = {
     ]
   },
   6: {
+    video: {
+      youtube: "boD6XFIBy5s",
+      titulo: "Pesquisa quantitativa e qualitativa",
+      duracao: "1 min 59 s",
+      credito: "Manual do Marketing",
+      observe: "qual das duas abordagens responde melhor à pergunta do seu trabalho?"
+    },
     atividades: [
       {
         id: "dados",
@@ -593,6 +621,13 @@ const PRATICAS = {
     ]
   },
   11: {
+    video: {
+      youtube: "FgsHTph5YYs",
+      titulo: "O resumo de um artigo científico",
+      duracao: "2 min 36 s",
+      credito: "Trilhas na Pós-Graduação",
+      observe: "que partes do resumo aparecem marcadas em cores diferentes?"
+    },
     atividades: [
       {
         id: "resumo",
@@ -754,6 +789,13 @@ const PRATICAS = {
     ]
   },
   16: {
+    video: {
+      youtube: "blGWa3c3qRw",
+      titulo: "Como elaborar um pitch",
+      duracao: "1 min 39 s",
+      credito: "Sebrae RS",
+      observe: "o que muda quando a plateia é uma banca, e não um investidor?"
+    },
     atividades: [
       {
         id: "pitch",
