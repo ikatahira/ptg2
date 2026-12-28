@@ -46,7 +46,7 @@ const PRATICAS = {
             opcoes: [
               "Como acabar com os crimes digitais?",
               "Quais falhas aparecem na rede Wi-Fi do laboratório?",
-              "Quais são todas as ameaças da internet?"
+              "Quais são as ameaças a todas as empresas do Brasil?"
             ],
             certa: "Quais falhas aparecem na rede Wi-Fi do laboratório?",
             porque: "Ele tem lugar, objeto e tamanho definidos."
@@ -56,7 +56,7 @@ const PRATICAS = {
             opcoes: [
               "Conversar com o orientador e registrar a resposta com justificativa",
               "Ignorar o pedido",
-              "Mudar o tema do trabalho"
+              "Fazer a mudança sem comentar, para não atrasar a próxima entrega"
             ],
             certa: "Conversar com o orientador e registrar a resposta com justificativa",
             porque: "Todo apontamento recebe uma resposta, mesmo quando a sugestão não é aceita."
@@ -102,7 +102,7 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Qual tarefa tem o melhor tamanho para o quadro?",
-            opcoes: ["Fazer o TCC", "Pensar no trabalho", "Escrever a descrição do ambiente de teste"],
+            opcoes: ["Fazer toda a parte prática e escrever os resultados", "Pensar no trabalho", "Escrever a descrição do ambiente de teste"],
             certa: "Escrever a descrição do ambiente de teste",
             porque: "Ela cabe em uma ou duas semanas e tem um fim claro."
           },
@@ -110,7 +110,7 @@ const PRATICAS = {
             texto: "Seu experimento depende de um equipamento emprestado. Qual é a melhor resposta ao risco?",
             opcoes: [
               "Definir agora um plano alternativo e uma data-limite",
-              "Esperar e torcer",
+              "Manter o plano e avisar a banca se o equipamento não chegar",
               "Deixar o experimento para a última semana"
             ],
             certa: "Definir agora um plano alternativo e uma data-limite",
@@ -119,7 +119,7 @@ const PRATICAS = {
           {
             texto: "Como evitar perder o texto?",
             opcoes: [
-              "Salvar só no pendrive",
+              "Salvar sempre no mesmo arquivo do computador de casa",
               "Guardar cópia em outro lugar e controlar as versões",
               "Mandar para si mesmo uma vez por semestre"
             ],
@@ -188,13 +188,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "A busca trouxe 12 mil resultados. O que fazer?",
-            opcoes: ["Ler os dez primeiros", "Trocar AND por OR", "Acrescentar termos com AND e limitar o período"],
+            opcoes: ["Ler os dez primeiros, que são sempre os mais relevantes", "Trocar AND por OR", "Acrescentar termos com AND e limitar o período"],
             certa: "Acrescentar termos com AND e limitar o período",
             porque: "O OR aumenta os resultados. O AND diminui."
           },
           {
             texto: "O que marca uma revisão sistemática?",
-            opcoes: ["Um método declarado, que outra pessoa consegue repetir", "Citar muitos autores", "Usar só livros"],
+            opcoes: ["Um método declarado, que outra pessoa consegue repetir", "Um número alto de autores citados em cada parágrafo", "Usar só livros"],
             certa: "Um método declarado, que outra pessoa consegue repetir",
             porque: "Por isso você registra bases, datas, expressões e critérios."
           }
@@ -252,7 +252,7 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Você reescreveu a ideia de um autor com as suas palavras. Precisa citar?",
-            opcoes: ["Não, porque o texto é seu", "Sim, porque a ideia continua sendo do autor", "Só se usar mais de três linhas"],
+            opcoes: ["Não, porque só a cópia literal precisa de fonte", "Sim, porque a ideia continua sendo do autor", "Só se usar mais de três linhas"],
             certa: "Sim, porque a ideia continua sendo do autor",
             porque: "Paráfrase sem fonte também é plágio."
           },
@@ -264,7 +264,7 @@ const PRATICAS = {
           },
           {
             texto: "O Zotero gerou uma referência com o ano errado. O que fazer?",
-            opcoes: ["Corrigir o registro no Zotero e atualizar o documento", "Corrigir só no texto final", "Deixar assim, porque o programa segue a ABNT"],
+            opcoes: ["Corrigir o registro no Zotero e atualizar o documento", "Corrigir só no texto final, porque o Zotero não permite editar", "Deixar assim, porque o programa segue a ABNT"],
             certa: "Corrigir o registro no Zotero e atualizar o documento",
             porque: "Se você corrigir só no texto, o erro volta na próxima atualização das citações."
           }
@@ -345,7 +345,7 @@ const PRATICAS = {
             texto: "Você quer analisar com IA entrevistas que têm nomes. O que fazer antes?",
             opcoes: [
               "Enviar tudo e apagar depois",
-              "Pedir segredo à ferramenta",
+              "Escrever no pedido que a ferramenta não pode guardar nem divulgar as entrevistas",
               "Retirar os dados que identificam as pessoas e conferir o que foi consentido"
             ],
             certa: "Retirar os dados que identificam as pessoas e conferir o que foi consentido",
@@ -419,7 +419,7 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Você quer testar a segurança do site de uma empresa. O que é obrigatório?",
-            opcoes: ["Autorização por escrito, com o que pode ser testado", "Avisar depois do teste", "Usar uma rede de casa"],
+            opcoes: ["Autorização por escrito, com o que pode ser testado", "Avisar depois do teste", "Usar só ferramentas gratuitas e não alterar nenhum dado"],
             certa: "Autorização por escrito, com o que pode ser testado",
             porque: "Sem autorização, o teste pode ser crime, mesmo com boa intenção."
           },
@@ -476,7 +476,7 @@ const PRATICAS = {
             opcoes: [
               "O teste usou um programa de varredura",
               "O teste usou o Nmap 7.95 em uma VM com 4 GB de memória",
-              "O teste foi feito em um computador bom"
+              "O teste usou um programa de varredura atualizado em um computador rápido"
             ],
             certa: "O teste usou o Nmap 7.95 em uma VM com 4 GB de memória",
             porque: "Nome, versão e ambiente mudam o resultado."
@@ -489,7 +489,7 @@ const PRATICAS = {
           },
           {
             texto: "O teste muda só o tamanho da senha e mede o tempo para quebrá-la. Qual é a variável medida?",
-            opcoes: ["O tamanho da senha", "O tempo para quebrar a senha", "O computador usado"],
+            opcoes: ["O tamanho da senha", "O tempo para quebrar a senha", "O número de senhas criadas para o teste"],
             certa: "O tempo para quebrar a senha",
             porque: "O tamanho é o que você muda. O resto precisa ficar igual."
           }
@@ -532,13 +532,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Um gráfico de barras começa em 90, e não em zero. Qual é o problema?",
-            opcoes: ["Diferenças pequenas parecem enormes", "O gráfico fica sem cor", "As barras somem"],
+            opcoes: ["Diferenças pequenas parecem enormes", "O gráfico fica sem cor", "As barras deixam de mostrar o valor total"],
             certa: "Diferenças pequenas parecem enormes",
             porque: "Em barras, o comprimento representa o valor. Por isso o eixo começa em zero."
           },
           {
             texto: "Como tornar o gráfico legível para quem tem daltonismo?",
-            opcoes: ["Usar verde e vermelho", "Usar também rótulos, traços ou formas diferentes", "Usar mais cores"],
+            opcoes: ["Usar verde e vermelho", "Usar também rótulos, traços ou formas diferentes", "Usar tons mais fortes de verde e de vermelho nas linhas"],
             certa: "Usar também rótulos, traços ou formas diferentes",
             porque: "A informação não pode depender só da cor."
           },
@@ -602,14 +602,14 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Seu resultado foi diferente do de três artigos. O que fazer?",
-            opcoes: ["Esconder a diferença", "Mudar o resultado", "Mostrar a diferença e discutir possíveis explicações"],
+            opcoes: ["Esconder a diferença", "Retirar os três artigos para o texto ficar coerente", "Mostrar a diferença e discutir possíveis explicações"],
             certa: "Mostrar a diferença e discutir possíveis explicações",
             porque: "A divergência pode vir da amostra, do ambiente ou da versão da ferramenta."
           },
           {
             texto: "Qual frase apresenta bem uma limitação?",
             opcoes: [
-              "O trabalho tem muitas falhas",
+              "O trabalho tem falhas, como qualquer pesquisa feita em pouco tempo por uma pessoa",
               "O teste durou uma semana, o que não permite avaliar o uso prolongado",
               "Faltou tempo"
             ],
@@ -669,7 +669,7 @@ const PRATICAS = {
           {
             texto: "Qual título informa melhor?",
             opcoes: [
-              "Um estudo sobre segurança",
+              "Um estudo sobre a importância da segurança da informação",
               "Avaliação da força de senhas em uma escola técnica",
               "Senhas: ontem, hoje e sempre"
             ],
@@ -678,7 +678,7 @@ const PRATICAS = {
           },
           {
             texto: "Como conferir a tradução de um termo técnico no abstract?",
-            opcoes: ["Ver como artigos da área em inglês usam o termo", "Traduzir palavra por palavra", "Deixar em português"],
+            opcoes: ["Ver como artigos da área em inglês usam o termo", "Usar a primeira tradução que o dicionário comum mostrar", "Deixar em português"],
             certa: "Ver como artigos da área em inglês usam o termo",
             porque: "Tradutores automáticos erram justamente os termos da área."
           }
@@ -729,7 +729,7 @@ const PRATICAS = {
           {
             texto: "O link de uma fonte não abre mais. O que fazer?",
             opcoes: [
-              "Deixar o link quebrado",
+              "Manter o link e a data de acesso antiga, porque ele funcionava na época",
               "Apagar a citação e manter a ideia",
               "Procurar o DOI ou outra versão confiável e atualizar a referência"
             ],
@@ -771,7 +771,7 @@ const PRATICAS = {
           {
             texto: "Qual combinação se lê melhor do fundo da sala?",
             opcoes: [
-              "Cinza claro em fundo branco",
+              "Texto claro sobre uma foto colorida, com letra média",
               "Texto escuro em fundo claro, com letra grande",
               "Letra pequena para caber tudo"
             ],
@@ -780,7 +780,7 @@ const PRATICAS = {
           },
           {
             texto: "Você tem dez minutos e fez quarenta slides. O que fazer?",
-            opcoes: ["Falar mais rápido", "Cortar e ficar com as ideias principais", "Pular slides durante a fala"],
+            opcoes: ["Falar mais rápido para mostrar todos os slides", "Cortar e ficar com as ideias principais", "Pular slides durante a fala"],
             certa: "Cortar e ficar com as ideias principais",
             porque: "Ensaie com cronômetro e deixe uma folga."
           }
@@ -835,14 +835,14 @@ const PRATICAS = {
             opcoes: [
               "Dizer que o trabalho não investigou isso e indicar como poderia ser estudado",
               "Inventar uma resposta",
-              "Mudar de assunto"
+              "Dar uma resposta provável, sem avisar que ela não foi testada no trabalho"
             ],
             certa: "Dizer que o trabalho não investigou isso e indicar como poderia ser estudado",
             porque: "A banca respeita quem conhece os limites do próprio trabalho."
           },
           {
             texto: "Você não entendeu a pergunta. O que fazer?",
-            opcoes: ["Responder qualquer coisa", "Repetir com suas palavras e confirmar", "Ficar em silêncio"],
+            opcoes: ["Responder qualquer coisa", "Repetir com suas palavras e confirmar", "Responder sobre a parte que você domina melhor"],
             certa: "Repetir com suas palavras e confirmar",
             porque: "Isso também dá alguns segundos para organizar a resposta."
           }
